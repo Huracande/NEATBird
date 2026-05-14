@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training output
+neat_training.csv
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
